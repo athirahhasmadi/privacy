@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syariah Alert – Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1a1a1a; --bg: #ffffff; --muted: #555; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #e8e8e8; --bg: #141414; --muted: #aaa; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.8rem; margin-bottom: 0; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .muted { color: var(--muted); }
+  hr { border: 0; border-top: 1px solid var(--muted); opacity: .3; margin: 3rem 0; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<h1>Syariah Alert – Privacy Policy</h1>
+<p class="muted">Last updated: 2 December 2026</p>
+
+<h2>What this app does</h2>
+<p>Syariah Alert is a private tool used by a single Syariah lawyer. Once an hour it uses the Threads API keyword search to find <strong>public</strong> Threads posts that mention Syariah-law topics (for example "peguam syarie", "nafkah anak", "hadhanah"). It sends a short notification about each matching post to the app owner's own Telegram chat. The owner reads the posts and decides personally whether to reply on Threads. The app never posts, replies, likes or sends messages on Threads.</p>
+
+<h2>Data we access</h2>
+<ul>
+  <li>For public posts that match a keyword: the post ID, text, author username, permalink and timestamp, as returned by the Threads API.</li>
+  <li>For the app owner's own Threads account: the basic profile information needed to authorise the app (user ID and username).</li>
+</ul>
+<p>We do not access private profiles, direct messages, follower lists, or any other personal data.</p>
+
+<h2>How data is used and stored</h2>
+<ul>
+  <li>Matching posts are used only to notify the app owner. The data is not sold, shared with third parties, used for advertising, or used to train any model.</li>
+  <li>The app has <strong>no database</strong>. Post data is held in memory for the duration of each hourly run (under one minute) and then discarded.</li>
+  <li>The notification is delivered to the owner's private Telegram chat, where it remains until the owner deletes it.</li>
+  <li>The app owner's Threads access token is stored as an encrypted secret in GitHub Actions and is never logged or shared.</li>
+</ul>
+
+<h2>Data deletion</h2>
+<p>To ask us to delete any notification that contains your post, email <a href="mailto:hidayatul95.nha@gmail.com">hidayatul95.nha@gmail.com</a> with a link to the post. We will delete it from the owner's Telegram chat within 7 days and confirm by email. Deleting your post on Threads also removes it from all future searches.</p>
+<p>The app owner can revoke the app's access at any time in Threads: <em>Settings → Account → Website permissions</em>.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:hidayatul95.nha@gmail.com">hidayatul95.nha@gmail.com</a></p>
+
+<hr>
+
+<h1>Syariah Alert – Dasar Privasi</h1>
+<p class="muted">Kemas kini terakhir: 2 Disember 2026</p>
+
+<h2>Fungsi app ini</h2>
+<p>Syariah Alert ialah alat peribadi yang digunakan oleh seorang peguam syarie. Setiap jam, app ini menggunakan carian kata kunci Threads API untuk mencari post Threads <strong>awam</strong> yang menyebut topik undang-undang syariah. Bagi setiap post yang sepadan, satu notifikasi ringkas dihantar ke chat Telegram pemilik app. Pemilik membaca post itu dan membuat keputusan sendiri sama ada mahu membalas di Threads. App ini tidak pernah membuat post, membalas, like atau menghantar mesej di Threads.</p>
+
+<h2>Data yang diakses</h2>
+<p>Bagi post awam yang sepadan, app ini mengakses ID post, teks, username penulis, pautan dan masa post. Bagi akaun Threads pemilik app, app ini hanya mengakses ID pengguna dan username untuk tujuan kebenaran. Profil private, mesej peribadi dan senarai pengikut tidak diakses.</p>
+
+<h2>Penggunaan dan penyimpanan</h2>
+<p>Data hanya digunakan untuk memaklumkan pemilik app. Data tidak dijual, tidak dikongsi dengan pihak ketiga, dan tidak digunakan untuk iklan. App ini tiada pangkalan data. Data dipegang dalam memori semasa setiap run (kurang dari satu minit), kemudian dibuang. Notifikasi kekal dalam chat Telegram pemilik sehingga dipadam oleh pemilik.</p>
+
+<h2>Pemadaman data</h2>
+<p>Untuk meminta pemadaman notifikasi yang mengandungi post anda, email <a href="mailto:hidayatul95.nha@gmail.com">hidayatul95.nha@gmail.com</a> bersama pautan post tersebut. Notifikasi itu akan dipadam dalam masa 7 hari, dan anda akan menerima pengesahan melalui email.</p>
+</main>
+</body>
+</html>
